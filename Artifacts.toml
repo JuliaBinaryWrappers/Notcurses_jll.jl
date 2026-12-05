@@ -1,160 +1,160 @@
 [[Notcurses]]
 arch = "aarch64"
-git-tree-sha1 = "55651ae4ddf629473151081d2d3407ac0c91f812"
+git-tree-sha1 = "9f7e55a809c26a13a6445a361dfe1dac94e6aa74"
 os = "macos"
 
     [[Notcurses.download]]
-    sha256 = "08b53f36fb31dba0db642eca8852c06e9014d80f44205152092f9aead78cada3"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.aarch64-apple-darwin.tar.gz"
+    sha256 = "af917cf37e84ab5472cdbfdbdd9e2314c86cda7b67baf65ef10976aac360e44f"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.aarch64-apple-darwin.tar.gz"
 [[Notcurses]]
 arch = "aarch64"
-git-tree-sha1 = "b6e9e9f1d3076c2be6ee05e3a0cc9162b867b298"
+git-tree-sha1 = "a7685b450afe3f951ac9711b3c9e05869340fa8d"
 libc = "glibc"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "2ccccf79089469ae5353b8ebdb86983422be12f27eeae839fb49d28bde901e4d"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.aarch64-linux-gnu.tar.gz"
+    sha256 = "52e92e312512a7a08c83d57ef31559e5d20f75a02ff27d474aa1dbc1e34d84ab"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.aarch64-linux-gnu.tar.gz"
 [[Notcurses]]
 arch = "aarch64"
-git-tree-sha1 = "d26cd7e229ed90ee550916e5e6efd60aba9af809"
+git-tree-sha1 = "4b24693682cb89907618c310258f5ebef9629af5"
 libc = "musl"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "e4917a89382f70902ebfee64c48d0d58b3491212c1a095e5e03cd32c5a85e23f"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.aarch64-linux-musl.tar.gz"
+    sha256 = "728b71cfe23f9b4938623e093af080ae7f604c06491d61608f463cc78a057734"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.aarch64-linux-musl.tar.gz"
 [[Notcurses]]
 arch = "aarch64"
-git-tree-sha1 = "1a92006554fb2c0c1e722ea8303bda740c968923"
+git-tree-sha1 = "98ea052be3f2b0072807fb88c1eedc2021c4c683"
 os = "freebsd"
 
     [[Notcurses.download]]
-    sha256 = "a17f3e9659019265ad435f8734c80d297f3e070d9ee90704226129f3a049e460"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "d4a352fc6881a1c9f118bad27a17ff1b93aa5329fdb638a9e5c72d5b1f2aaada"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.aarch64-unknown-freebsd.tar.gz"
 [[Notcurses]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "b3ce48b4bd29ad2ee911109e97e42dec28a5f768"
+git-tree-sha1 = "865db65ec41060056e9694836bc9de19a8b0e1f5"
 libc = "glibc"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "b659aa59239f37b14d2bb3f4b037a9b3cd286dad0f0382b6b69be19738df7634"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "0e76f02cff9f9ac4b200a9713a1d38b6de11074f4aa480dff63a72ddfa49ed12"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.armv6l-linux-gnueabihf.tar.gz"
 [[Notcurses]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "3f300e13e5e16a0aa3a29b2184f23b7e4c235bf2"
+git-tree-sha1 = "22c5594f1c3ee52b7154b52a6210806755f8b84b"
 libc = "musl"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "fa9654f4e0f8f6047d8dd5f985050c32343335059a446a60237ebff64d4e18cc"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "3a68789f205a78422857ceb969877a1f976e039fed3898e7391f3793f279b0df"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.armv6l-linux-musleabihf.tar.gz"
 [[Notcurses]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "59adda5b97ba5d2728b9846d19f140b845b40c03"
+git-tree-sha1 = "480a2fa00b4984fc533b2675361c2b174ddac92b"
 libc = "glibc"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "4e3b518739b4205c878b5d803c576d68bc00b910824589a77981af36e77ae9d8"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "126a8541c05df7b971af61496cec3ecfd4eb21122469186d09b4ca62849e9ea6"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.armv7l-linux-gnueabihf.tar.gz"
 [[Notcurses]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "d0c8e06b3aa5c83a1f7fc8280daaa0bb0efbec2b"
+git-tree-sha1 = "339a77cef2b49d081a4ad5224f9c70d9b3b35aa6"
 libc = "musl"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "d1b913d11095fc0f16b569473b55a9d9ef53645ada00babab323a8074b79147d"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "8f726fc26c98cdf0eee54f2025c5b66a57b4239cdb54d613710fb428f8e2661f"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.armv7l-linux-musleabihf.tar.gz"
 [[Notcurses]]
 arch = "i686"
-git-tree-sha1 = "7a1e441d6929a027acb61a514800d19fbdf223e7"
+git-tree-sha1 = "977b0f1c146784693a909f183a9c52052ccd3b2b"
 libc = "glibc"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "182e828ef92e1a7cd8ed84faca599e9a32bd5b839ce0bc4b61f21849803485e6"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.i686-linux-gnu.tar.gz"
+    sha256 = "590b0fbb8f4bef071d92cd147bee258e92efc7fc4144174dedcf9573da8de4f4"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.i686-linux-gnu.tar.gz"
 [[Notcurses]]
 arch = "i686"
-git-tree-sha1 = "c18976597ce126995099c6e52697b419cefcaa3e"
+git-tree-sha1 = "4336d5ab4e3ab9bc138dcff926f72243df0e9b5a"
 libc = "musl"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "26aa7474e738f7d8cd4831281ceb321f210e82b35951b0b6c044b021198d6c3d"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.i686-linux-musl.tar.gz"
+    sha256 = "5d5d8a9822980a1a3cf45dea9533e858e6d2d50a6dedb0b3725b7c80fa04f009"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.i686-linux-musl.tar.gz"
 [[Notcurses]]
 arch = "i686"
-git-tree-sha1 = "8b8b511520d0a565554d200859e32c84aa0b703c"
+git-tree-sha1 = "7a64f1b587ff3eeb3a100c27c08733107c30c0c5"
 os = "windows"
 
     [[Notcurses.download]]
-    sha256 = "ce78797b5bfd063335206b6d0dac6efea55ed3e420c4f4454ed4ada28e1c0d9d"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.i686-w64-mingw32.tar.gz"
+    sha256 = "a2cc1f065c5c74510b42f83ad6c6365d66fa5b21622cf46f11da1e0b8117c3d3"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.i686-w64-mingw32.tar.gz"
 [[Notcurses]]
 arch = "powerpc64le"
-git-tree-sha1 = "b6648abf4cf6040e3524a5c77ed32c357aff837b"
+git-tree-sha1 = "76e565b38a2e7d623cbf603410ec4523920a0e39"
 libc = "glibc"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "5bb390eae001d08b0cee2c4cc7f0c4fdec7e6cf0a0c0ba5d99edc3e8ee87655c"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "9c2e0887b23671649ed6be8d83b925687db655247e4f4b7a644c16b4c1ad559d"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.powerpc64le-linux-gnu.tar.gz"
 [[Notcurses]]
 arch = "riscv64"
-git-tree-sha1 = "eadb994bca3e831f80d45a6f9639a1c2e8e4e4d7"
+git-tree-sha1 = "3f0d48af6456f938a14a524e2d07365b385f8155"
 libc = "glibc"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "2704b64f072af5b35a4cf4889de2b4adfb76d5a34f92a0a07e5e5d41be153611"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.riscv64-linux-gnu.tar.gz"
+    sha256 = "f56f6d4534c4313c651b7af01a8592718c3af040744b3b004be09163e5c02247"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.riscv64-linux-gnu.tar.gz"
 [[Notcurses]]
 arch = "x86_64"
-git-tree-sha1 = "f5f5f383c6d5fe2427b95a03515a549f17cf5234"
+git-tree-sha1 = "aaf0f831a6ea62aea37f1292afce124ec0963561"
 os = "macos"
 
     [[Notcurses.download]]
-    sha256 = "96df8b4cb7cee6c1b38334d6bc360df9ffd96d1e5a873d135d225a1ba8a11a36"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.x86_64-apple-darwin.tar.gz"
+    sha256 = "94b76061d0e4a9e7334b02834e431bec72813ae569f8eac7a89f94ab999b7d89"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.x86_64-apple-darwin.tar.gz"
 [[Notcurses]]
 arch = "x86_64"
-git-tree-sha1 = "cae4c97330b4af1c6bc7afafb87bb4de2f6e1eb0"
+git-tree-sha1 = "f205bc94bf989cb2ba4e87e75d49b678b07c969e"
 libc = "glibc"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "0c7c0c9713098c6077095e99f7f8a5624612493c277808b49c9530f136749bef"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.x86_64-linux-gnu.tar.gz"
+    sha256 = "f9534d6b506328b5c325bc3b64b5fafbdfcaa6e2838d874fcdfca816c5c1ceb7"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.x86_64-linux-gnu.tar.gz"
 [[Notcurses]]
 arch = "x86_64"
-git-tree-sha1 = "853c633380b89f2fbf98f05784832b2bea208278"
+git-tree-sha1 = "3fbd4e061cd3c290137acc7b00f533366b0e1c08"
 libc = "musl"
 os = "linux"
 
     [[Notcurses.download]]
-    sha256 = "f75d79c4678271274b06e094ab563e2b03bf556c68a0fde8d1ced55cdbee878a"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.x86_64-linux-musl.tar.gz"
+    sha256 = "de65b2840343dff99caae2819a59c94de6d3b27392ccaba22765dc079399c11c"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.x86_64-linux-musl.tar.gz"
 [[Notcurses]]
 arch = "x86_64"
-git-tree-sha1 = "0b768f5de89a2f92ad1d6131dde2e7ba778b5169"
+git-tree-sha1 = "a0c11a387c930fab718c84e61f04658446c1f1bd"
 os = "freebsd"
 
     [[Notcurses.download]]
-    sha256 = "376fa79856e6b7a71c6b232741cdfed53989b4d2dd5beca60d20ecbc164b8145"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "c2314f01331e93897f0c75afe19b270547eb0d73d2f9216101fb347e680870f2"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.x86_64-unknown-freebsd.tar.gz"
 [[Notcurses]]
 arch = "x86_64"
-git-tree-sha1 = "ac0d4774438190e4af7935de47c69f85c1df6991"
+git-tree-sha1 = "d2f7df9463f9b47d2fd98dc67dac1465ed26af8d"
 os = "windows"
 
     [[Notcurses.download]]
-    sha256 = "982cfb325b943f4428d91c957aab1361d3f92623b3d295b6c3372b91569ae9e3"
-    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.17+0/Notcurses.v3.0.17.x86_64-w64-mingw32.tar.gz"
+    sha256 = "5c1496781f5e5d63ed102835f6c33aeeecd9a8f82d31cd86259c0ac79209e05a"
+    url = "https://github.com/JuliaBinaryWrappers/Notcurses_jll.jl/releases/download/Notcurses-v3.0.18+0/Notcurses.v3.0.18.x86_64-w64-mingw32.tar.gz"

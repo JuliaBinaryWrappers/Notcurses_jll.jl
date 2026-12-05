@@ -6,31 +6,13 @@ using Ncurses_jll
 using libdeflate_jll
 using libunistring_jll
 JLLWrappers.@generate_wrapper_header("Notcurses")
+JLLWrappers.@declare_executable_product(notcurses_demo)
+JLLWrappers.@declare_executable_product(notcurses_info)
 JLLWrappers.@declare_library_product(libnotcurses, "@rpath/libnotcurses.3.dylib")
 JLLWrappers.@declare_library_product(libnotcurses_core, "@rpath/libnotcurses-core.3.dylib")
 JLLWrappers.@declare_library_product(libnotcurses_ffi, "@rpath/libnotcurses-ffi.3.dylib")
-JLLWrappers.@declare_executable_product(notcurses_demo)
-JLLWrappers.@declare_executable_product(notcurses_info)
 function __init__()
     JLLWrappers.@generate_init_header(FFMPEG_jll, Ncurses_jll, libdeflate_jll, libunistring_jll)
-    JLLWrappers.@init_library_product(
-        libnotcurses,
-        "lib/libnotcurses.3.0.17.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libnotcurses_core,
-        "lib/libnotcurses-core.3.0.17.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libnotcurses_ffi,
-        "lib/libnotcurses-ffi.3.0.17.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
     JLLWrappers.@init_executable_product(
         notcurses_demo,
         "bin/notcurses-demo",
@@ -39,6 +21,24 @@ function __init__()
     JLLWrappers.@init_executable_product(
         notcurses_info,
         "bin/notcurses-info",
+    )
+
+    JLLWrappers.@init_library_product(
+        libnotcurses,
+        "lib/libnotcurses.3.0.18.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libnotcurses_core,
+        "lib/libnotcurses-core.3.0.18.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libnotcurses_ffi,
+        "lib/libnotcurses-ffi.3.0.18.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@generate_init_footer()
