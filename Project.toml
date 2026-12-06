@@ -13,10 +13,10 @@ FFMPEG_jll = "b22a6f82-2f65-5046-a5b2-351ab43fb4e5"
 
 [compat]
 Libdl = "< 0.0.1, 1"
-julia = "1.6"
+julia = "1.10"
 JLLWrappers = "1.7.0"
 libdeflate_jll = "1.25"
 Artifacts = "< 0.0.1, 1"
 libunistring_jll = "1.4.1"
 Ncurses_jll = "6.6"
-FFMPEG_jll = "8.0.1"
+FFMPEG_jll = "9.1.0"
